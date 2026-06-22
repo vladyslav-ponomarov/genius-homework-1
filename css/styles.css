@@ -1,0 +1,217 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Play';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/play-v21-cyrillic_latin-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/roboto-v51-cyrillic_latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/roboto-v51-cyrillic_latin-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/roboto-v51-cyrillic_latin-700.woff2') format('woff2');
+}
+
+:root {
+    --color-primary-light: #ffffff;
+    --color-primary-light-blue: #2b7fff;
+    --color-primary-dark-blue: #011c44;
+    --color-secondary-light-grey: #747272;
+    --color-secondary-light-yellow: #FFD02B;
+    --color-secondary-dark-grey: #4A4A4A;
+    --color-secondary-dark-blue: #011F4A;
+}
+
+body {
+    color: var(--color-primary-dark-blue);
+    font-family: Roboto, sans-serif;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+
+ul {
+    list-style-type: none;
+}
+
+/* Logo */
+.logo-header {
+    color: var(--color-primary-light-blue);
+    text-decoration: none;
+    font-family: Play, sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 0.95;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+
+.logo-footer {
+    color: var(--color-primary-light-blue);
+    text-decoration: none;
+    font-family: Play, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 0.87;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+
+/* Header */
+header {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.header-link {
+    color: var(--color-primary-dark-blue);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.header-link:hover {
+    color: var(--color-primary-light-blue);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Hero section */
+.hero-title {
+    color: var(--color-primary-light-blue);
+    font-family: Play, sans-serif;
+    font-weight: 700;
+    font-size: 140px;
+    letter-spacing: 0%;
+    line-height: 0.8;
+    text-transform: capitalize;
+}
+
+.under-hero-title {
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: 0%;
+}
+
+/* Button */
+.button1 {
+    color: var(--color-primary-light);
+    background-color: var(--color-primary-light-blue);
+    border-radius: 32px;
+    border: transparent;
+    font-weight: 600;
+}
+
+/* H2 Sections */
+.section-title {
+    font-family: Play, sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.section-title .accent {
+    color: var(--color-primary-light-blue);
+}
+
+.section2-title {
+    font-family: Play, sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.section2-title .accent {
+    color: var(--color-primary-light-blue);
+    text-transform: capitalize;
+}
+
+.section2-paragraph {
+    line-height: 1.7;
+    letter-spacing: 0%;
+}
+
+.accent2 {
+    font-weight: 600;
+   text-transform: capitalize; 
+}
+
+.why-people-choose-us-list {
+    line-height: 1.3;
+    letter-spacing: 0%;
+}
+
+/* Treatments Section */
+.treatments-titles {
+    color: var(--color-primary-light);
+    font-size: 22px;
+    line-height: 1.18;
+}
+
+/* Form Section */
+.form {
+    color: var(--color-primary-light);
+}
+
+.form .accent {
+    color: var(--color-primary-light-blue);
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-primary-dark-blue);
+}
+
+.footer-link {
+    color: var(--color-primary-light);
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--color-primary-light-blue);
+    text-decoration: none;
+}
+
+.address-link {
+    color: var(--color-primary-light);
+    text-decoration: none;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.address-link:hover {
+    color: var(--color-primary-light-blue);
+    text-decoration: none;
+}
+
+.address-copyright {
+    color: var(--color-secondary-light-grey);
+    font-style: normal;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
